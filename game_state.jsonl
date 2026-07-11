@@ -1,16 +1,11 @@
-{"timestamp": "22:35:08.648", "elapsed_s": 0, "frame": 60, "screen_size": [1280, 720]}
-{"timestamp": "22:35:08.719", "elapsed_s": 0, "frame": 120, "screen_size": [1280, 720]}
-{"timestamp": "22:35:08.794", "elapsed_s": 0, "frame": 180, "screen_size": [1280, 720]}
-{"timestamp": "22:35:08.857", "elapsed_s": 0, "frame": 240, "screen_size": [1280, 720]}
-{"timestamp": "22:35:08.907", "elapsed_s": 0, "frame": 300, "screen_size": [1280, 720]}
-{"timestamp": "22:35:08.947", "elapsed_s": 0, "frame": 360, "screen_size": [1280, 720]}
-{"timestamp": "22:35:08.982", "elapsed_s": 0, "frame": 420, "screen_size": [1280, 720]}
-{"timestamp": "22:35:09.019", "elapsed_s": 0, "frame": 480, "screen_size": [1280, 720]}
-{"timestamp": "22:35:09.061", "elapsed_s": 0, "frame": 540, "screen_size": [1280, 720]}
-{"timestamp": "22:35:09.095", "elapsed_s": 0, "frame": 600, "screen_size": [1280, 720]}
-{"timestamp": "22:35:09.131", "elapsed_s": 0, "frame": 660, "screen_size": [1280, 720]}
-{"timestamp": "22:35:09.172", "elapsed_s": 0, "frame": 720, "screen_size": [1280, 720]}
-{"timestamp": "22:35:09.206", "elapsed_s": 0, "frame": 780, "screen_size": [1280, 720]}
-{"timestamp": "22:35:09.244", "elapsed_s": 0, "frame": 840, "screen_size": [1280, 720]}
-{"timestamp": "22:35:09.288", "elapsed_s": 0, "frame": 900, "screen_size": [1280, 720]}
-{"timestamp": "22:35:09.324", "elapsed_s": 0, "frame": 960, "screen_size": [1280, 720]}
+{"timestamp": "16:38:08.388", "elapsed_s": 1, "frame": 60, "screen_size": [1280, 720], "updatable": {"count": 1, "sprites": [{"type": "Player", "pos": [640.0, 360.0], "vel": [0.0, 0.0], "rad": 20, "rot": 0}]}, "drawable": {"count": 1, "sprites": [{"type": "Player", "pos": [640.0, 360.0], "vel": [0.0, 0.0], "rad": 20, "rot": 0}]}}
+{"timestamp": "16:38:09.360", "elapsed_s": 2, "frame": 120, "screen_size": [1280, 720], "updatable": {"count": 1, "sprites": [{"type": "Player", "pos": [582.29, 406.82], "vel": [0.0, 0.0], "rad": 20, "rot": -131.1}]}, "drawable": {"count": 1, "sprites": [{"type": "Player", "pos": [582.29, 406.82], "vel": [0.0, 0.0], "rad": 20, "rot": -131.1}]}}
+{"timestamp": "16:38:10.321", "elapsed_s": 2, "frame": 180, "screen_size": [1280, 720], "updatable": {"count": 1, "sprites": [{"type": "Player", "pos": [613.45, 409.37], "vel": [0.0, 0.0], "rad": 20, "rot": -63.6}]}, "drawable": {"count": 1, "sprites": [{"type": "Player", "pos": [613.45, 409.37], "vel": [0.0, 0.0], "rad": 20, "rot": -63.6}]}}
+{"timestamp": "16:38:11.282", "elapsed_s": 3, "frame": 240, "screen_size": [1280, 720], "updatable": {"count": 1, "sprites": [{"type": "Player", "pos": [661.63, 361.42], "vel": [0.0, 0.0], "rad": 20, "rot": -318.3}]}, "drawable": {"count": 1, "sprites": [{"type": "Player", "pos": [661.63, 361.42], "vel": [0.0, 0.0], "rad": 20, "rot": -318.3}]}}
+{"timestamp": "16:38:12.247", "elapsed_s": 4, "frame": 300, "screen_size": [1280, 720], "updatable": {"count": 1, "sprites": [{"type": "Player", "pos": [579.2, 348.62], "vel": [0.0, 0.0], "rad": 20, "rot": -381.9}]}, "drawable": {"count": 1, "sprites": [{"type": "Player", "pos": [579.2, 348.62], "vel": [0.0, 0.0], "rad": 20, "rot": -381.9}]}}
+{"timestamp": "16:38:13.212", "elapsed_s": 5, "frame": 360, "screen_size": [1280, 720], "updatable": {"count": 1, "sprites": [{"type": "Player", "pos": [660.31, 362.92], "vel": [0.0, 0.0], "rad": 20, "rot": -352.2}]}, "drawable": {"count": 1, "sprites": [{"type": "Player", "pos": [660.31, 362.92], "vel": [0.0, 0.0], "rad": 20, "rot": -352.2}]}}
+{"timestamp": "16:38:14.174", "elapsed_s": 6, "frame": 420, "screen_size": [1280, 720], "updatable": {"count": 1, "sprites": [{"type": "Player", "pos": [505.61, 437.52], "vel": [0.0, 0.0], "rad": 20, "rot": -314.1}]}, "drawable": {"count": 1, "sprites": [{"type": "Player", "pos": [505.61, 437.52], "vel": [0.0, 0.0], "rad": 20, "rot": -314.1}]}}
+{"timestamp": "16:38:15.136", "elapsed_s": 7, "frame": 480, "screen_size": [1280, 720], "updatable": {"count": 1, "sprites": [{"type": "Player", "pos": [464.95, 492.85], "vel": [0.0, 0.0], "rad": 20, "rot": -318.9}]}, "drawable": {"count": 1, "sprites": [{"type": "Player", "pos": [464.95, 492.85], "vel": [0.0, 0.0], "rad": 20, "rot": -318.9}]}}
+{"timestamp": "16:38:16.099", "elapsed_s": 8, "frame": 540, "screen_size": [1280, 720], "updatable": {"count": 1, "sprites": [{"type": "Player", "pos": [464.95, 492.85], "vel": [0.0, 0.0], "rad": 20, "rot": -318.9}]}, "drawable": {"count": 1, "sprites": [{"type": "Player", "pos": [464.95, 492.85], "vel": [0.0, 0.0], "rad": 20, "rot": -318.9}]}}
+{"timestamp": "16:38:17.060", "elapsed_s": 9, "frame": 600, "screen_size": [1280, 720], "updatable": {"count": 1, "sprites": [{"type": "Player", "pos": [464.95, 492.85], "vel": [0.0, 0.0], "rad": 20, "rot": -318.9}]}, "drawable": {"count": 1, "sprites": [{"type": "Player", "pos": [464.95, 492.85], "vel": [0.0, 0.0], "rad": 20, "rot": -318.9}]}}
+{"timestamp": "16:38:18.025", "elapsed_s": 10, "frame": 660, "screen_size": [1280, 720], "updatable": {"count": 1, "sprites": [{"type": "Player", "pos": [464.95, 492.85], "vel": [0.0, 0.0], "rad": 20, "rot": -318.9}]}, "drawable": {"count": 1, "sprites": [{"type": "Player", "pos": [464.95, 492.85], "vel": [0.0, 0.0], "rad": 20, "rot": -318.9}]}}
